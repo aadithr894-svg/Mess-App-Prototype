@@ -32,7 +32,7 @@ mysql_pool = pooling.MySQLConnectionPool(
     database="mess_app",
     port=4000,
     user="4B3CDtiQDjKTT7n.root",
-    password="FHUG7KXHDRQp0Pi3",
+    password="Msad52lHJMIFqELj",
 )
 
 
